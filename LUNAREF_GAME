@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUNAREF GAME | 公式サイト</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#101020;
+ color:#f5f0ff;
+ font-family:"Meiryo",sans-serif;
+ line-height:1.8;
+}
+header{
+ text-align:center;
+ padding:35px 15px;
+ background:linear-gradient(135deg,#17132e,#342052,#17132e);
+ border-bottom:2px solid #c5a34a;
+}
+.logo{font-size:42px;color:#e8d39a}
+header h1{margin:0;color:#e7d6ff;font-size:30px;letter-spacing:3px}
+header p{color:#d0bce8;margin:5px}
+nav{
+ display:flex;justify-content:center;flex-wrap:wrap;
+ gap:12px;padding:15px;background:#19182c;
+ position:sticky;top:0;z-index:5;
+}
+nav a{color:#e8d39a;text-decoration:none;font-size:14px}
+.hero{
+ text-align:center;padding:65px 20px;
+ background:linear-gradient(150deg,#292044,#17172f);
+}
+.hero h2{font-size:27px;color:#f1d994}
+.hero p{color:#ddd0f5}
+section{padding:28px 17px;max-width:900px;margin:auto}
+h2.section-title{
+ color:#e5c77a;border-left:5px solid #b99a52;
+ padding-left:12px;font-size:23px;
+}
+.card{
+ background:#202039;border:1px solid #51416d;
+ border-radius:12px;padding:18px;margin:15px 0;
+}
+.card h3{color:#e6ce91;margin-top:0}
+.card p{color:#ddd5ed}
+.btn{
+ display:inline-block;background:#b99a52;color:#171326;
+ padding:9px 17px;border-radius:7px;
+ text-decoration:none;font-weight:bold;
+}
+input,textarea{
+ width:100%;padding:12px;margin:7px 0;
+ border-radius:7px;border:1px solid #75638f;
+ background:#17172b;color:white;
+}
+button{
+ background:#b99a52;color:#171326;
+ padding:11px 20px;border:0;border-radius:7px;
+ font-weight:bold;
+}
+.preview{max-width:100%;margin-top:12px;border-radius:8px}
+.comment{border-bottom:1px solid #51416d;padding:10px 0}
+footer{
+ text-align:center;padding:25px;
+ background:#19182c;color:#c9b5e8;
+ border-top:2px solid #b99a52;
+}
+.small{font-size:12px;color:#b9aecb}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">☾ ⚔</div>
+ <h1>LUNAREF GAME</h1>
+ <p>ルナレフゲーム公式サイト</p>
+</header>
+
+<nav>
+ <a href="#home">ホーム</a>
+ <a href="#guide">ゲーム攻略</a>
+ <a href="#diary">制作日記</a>
+ <a href="#original">自作ゲーム</a>
+ <a href="#movie">動画・画像</a>
+ <a href="#goods">公式グッズ</a>
+ <a href="#comment">コメント</a>
+</nav>
+
+<div class="hero" id="home">
+ <h2>ゲームの世界を、もっと楽しもう。</h2>
+ <p>冒険・攻略・創作。ゲーム好きのための秘密基地。</p>
+ <p>WELCOME TO LUNAREF GAME</p>
+</div>
+
+<section id="guide">
+ <h2 class="section-title">⚔ ゲーム攻略</h2>
+ <div class="card">
+  <h3>ゲーム攻略情報</h3>
+  <p>スマートフォンゲームを中心に、攻略情報や初心者向けガイドを掲載していきます。</p>
+  <p class="small">記事はこれから追加していきます。</p>
+ </div>
+</section>
+
+<section id="diary">
+ <h2 class="section-title">📖 ゲーム制作日記</h2>
+ <div class="card">
+  <h3>PROJECT FANTASY</h3>
+  <p>オリジナルファンタジーRPGの制作記録。</p>
+  <p>マップ制作、キャラクター、物語、BGMなど、開発の様子を紹介します。</p>
+ </div>
+</section>
+
+<section id="original">
+ <h2 class="section-title">🏰 自作ゲーム紹介</h2>
+ <div class="card">
+  <h3>オリジナルゲームの世界へ</h3>
+  <p>制作中のゲームや体験版、最新のお知らせを紹介します。</p>
+ </div>
+</section>
+
+<section id="movie">
+ <h2 class="section-title">🎬 動画・画像ギャラリー</h2>
+ <div class="card">
+  <h3>ゲーム動画・スクリーンショット</h3>
+  <p>ゲームプレイ動画や制作風景、ゲーム画像などを紹介するコーナーです。</p>
+  <p class="small">動画をみんなに公開するには、YouTubeなどへの掲載、または動画ファイルを置くサービスとの連携が必要です。</p>
+ </div>
+</section>
+
+<section id="goods">
+ <h2 class="section-title">🌙 公式グッズショップ</h2>
+ <div class="card">
+  <h3> LUNAREF GAME OFFICIAL GOODS</h3>
+  <p>月と剣をシンボルにした、紫と金の公式グッズを展開予定！</p>
+  <a class="btn" href="https://suzuri.jp/" target="_blank">SUZURIショップへ</a>
+  <p class="small">自分のショップURLが決まったら、このリンクを変更します。</p>
+ </div>
+</section>
+
+<section id="comment">
+ <h2 class="section-title">💬 コメント欄</h2>
+ <div class="card">
+  <p>サイトへの感想やゲームの話を書いてね。</p>
+  <input id="nickname" placeholder="ニックネーム">
+  <textarea id="message" rows="4" placeholder="コメントを入力"></textarea>
+  <button onclick="addComment()">コメントする</button>
+  <div id="comments"></div>
+  <p class="small">※現在はこの端末のブラウザ内だけに保存されます。公開サイトで全員が読めるコメント欄にするには、後から仕組みを追加します。</p>
+ </div>
+</section>
+
+<footer>
+ <p>☾ ⚔ LUNAREF GAME</p>
+ <p>© LUNAREF GAME</p>
+</footer>
+
+<script>
+function addComment(){
+ const name=document.getElementById("nickname").value.trim();
+ const msg=document.getElementById("message").value.trim();
+ if(!name||!msg){alert("名前とコメントを入力してね");return;}
+ const data=JSON.parse(localStorage.getItem("lunaref_comments")||"[]");
+ data.push({name:name,msg:msg});
+ localStorage.setItem("lunaref_comments",JSON.stringify(data));
+ document.getElementById("nickname").value="";
+ document.getElementById("message").value="";
+ showComments();
+}
+function showComments(){
+ const data=JSON.parse(localStorage.getItem("lunaref_comments")||"[]");
+ const area=document.getElementById("comments");
+ area.replaceChildren();
+ data.slice().reverse().forEach(item=>{
+  const box=document.createElement("div");
+  box.className="comment";
+  const name=document.createElement("strong");
+  name.textContent=item.name;
+  const msg=document.createElement("p");
+  msg.textContent=item.msg;
+  box.append(name,msg);
+  area.appendChild(box);
+ });
+}
+showComments();
+</script>
+
+</body>
+</html>
